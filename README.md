@@ -314,11 +314,8 @@ To extend this project:
 
 ## 📄 License
 
-[Add your license information here]
+MIT License
 
-## 📧 Contact
-
-[Add your contact information here]
 
 ---
 
